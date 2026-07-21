@@ -22,3 +22,9 @@ variable "db_admin_password" {
   type      = string
   sensitive = true
 }
+
+variable "db_sku_name" {
+  type        = string
+  description = "SKU for PostgreSQL Flexible Server"
+  default     = "GP_Standard_D2s_v3"
+}

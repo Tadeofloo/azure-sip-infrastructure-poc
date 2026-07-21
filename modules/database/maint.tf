@@ -24,7 +24,7 @@ resource "azurerm_postgresql_flexible_server" "postgres_server" {
   administrator_password = var.db_admin_password
   zone                   = "1"
   storage_mb             = 32768
-  sku_name               = "B_Standard_B1ms"
+  sku_name = var.db_sku_name
 
   depends_on = [azurerm_private_dns_zone_virtual_network_link.dns_vnet_link]
 }

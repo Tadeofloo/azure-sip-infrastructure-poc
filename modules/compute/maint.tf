@@ -3,8 +3,8 @@ resource "azurerm_linux_virtual_machine_scale_set" "sip_vmss" {
   name                = "vmss-sip-prod"
   resource_group_name = var.resource_group_name
   location            = var.location
-  sku                 = "Standard_DS2_v2"
-  instances           = 2
+  sku       = var.vm_size
+  instances = var.instance_count
   admin_username      = var.admin_user
 
   admin_ssh_key {
