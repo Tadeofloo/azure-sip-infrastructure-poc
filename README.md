@@ -102,7 +102,7 @@ Trade-off: While Managed Disks provide the necessary IOPS for the operating syst
 
 ---
 
-## 🚀 Deployment Instructions
+##  Deployment Instructions
 
 **Step 1 — Navigate to the target environment directory**
 ```bash
@@ -140,6 +140,3 @@ terraform destroy
 
 ---
 
-## 📄 License
-
-This project is distributed under the license you define (e.g., MIT). Update this section as needed.
